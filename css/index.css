@@ -49,6 +49,14 @@ a:hover {
     color: var(--green-dark);
 }
 
+li a {
+    cursor: pointer;
+}
+
+input {
+    cursor: text;
+}
+
 .section-label {
     letter-spacing: 0.5px;
     color: var(--coral-accent);
