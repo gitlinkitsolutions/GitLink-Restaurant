@@ -28,6 +28,10 @@
     --transition: all 0.3s ease;
 }
 
+* {
+    cursor: default;
+}
+
 body {
     font-family: var(--font-family);
     color: var(--gray-800);
@@ -38,6 +42,7 @@ body {
 a {
     color: var(--green-primary);
     transition: var(--transition);
+    cursor: pointer;
 }
 
 a:hover {
