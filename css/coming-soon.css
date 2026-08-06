@@ -1,0 +1,52 @@
+/* ============================================================
+   GitLink Restaurant - Coming Soon Stylesheet (coming-soon.css)
+   Specific styles for the under-construction page
+   ============================================================ */
+
+.coming-soon-section {
+    position: relative;
+    overflow: hidden;
+}
+
+/* Subtle dotted pattern overlay for texture */
+.coming-soon-section::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: radial-gradient(#e0d8c8 1px, transparent 1px);
+    background-size: 28px 28px;
+    opacity: 0.5;
+    pointer-events: none;
+}
+
+.coming-soon-section .container {
+    position: relative;
+    z-index: 1;
+}
+
+/* Gentle pulse animation for the clock icon */
+.coming-soon-icon {
+    display: inline-block;
+    animation: softPulse 2.5s ease-in-out infinite;
+}
+
+@keyframes softPulse {
+
+    0%,
+    100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    50% {
+        transform: scale(1.06);
+        opacity: 0.85;
+    }
+}
+
+/* Ensure proper spacing on small devices */
+@media (max-width: 575.98px) {
+    .coming-soon-section {
+        min-height: 60vh !important;
+    }
+}
